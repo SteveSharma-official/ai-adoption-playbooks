@@ -4,3 +4,6 @@
 [submodule "books/book-02-google-gemini"]
 	path = books/book-02-google-gemini
 	url = ../ai-adoption-gemini-playbook
+[submodule "books/book-04-anthropic-claude"]
+	path = books/book-04-anthropic-claude
+	url = ../ai-adoption-claude-playbook

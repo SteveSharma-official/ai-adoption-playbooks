@@ -20,12 +20,40 @@ def bad(msg):
     print("  FAIL", msg)
 
 
+BOOK_DEFINED_KEYS = {"id", "title", "required_files"}
+
+
+def check_book_defined(b, path):
+    """Book-defined layout: folders follow the manuscript; each lab declares its evidence contract."""
+    ids = {}
+    for lj in sorted(path.glob("**/lab.json")):
+        if "lab-output" in lj.parts:
+            continue
+        rel = lj.parent.relative_to(path).as_posix()
+        meta = json.loads(lj.read_text())
+        missing = BOOK_DEFINED_KEYS - set(meta)
+        if missing:
+            bad(f"{rel}/lab.json missing keys {sorted(missing)}")
+        if meta.get("id") in ids:
+            bad(f"Duplicate lab id {meta.get('id')} in {rel} and {ids[meta['id']]}")
+        ids[meta.get("id")] = rel
+        for need in ("README.md", "tools/validate_lab_output.py"):
+            if not (lj.parent / need).exists():
+                bad(f"{rel}: missing {need}")
+    if not (path / "lab-index.json").exists():
+        bad(f"Book {b['number']}: missing lab-index.json")
+    print(f"  {len(ids)} labs (book-defined layout)")
+    return path
+
+
 def check_book(b):
     path = ROOT / b["submodule_path"]
     print(f"Book {b['number']}: {b['title']} ({path.relative_to(ROOT)})")
     if not (path / "README.md").exists():
         bad(f"Book {b['number']}: submodule not initialised. Run git submodule update --init --recursive")
         return
+    if b.get("lab_layout") == "book-defined":
+        return check_book_defined(b, path)
     ids = {}
     for lj in sorted(path.glob("**/lab.json")):
         if "workspace" in lj.parts:

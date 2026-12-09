@@ -1,5 +1,6 @@
 # Series registry. Status values: methodology | planned | labs-active | published
 # A book's folder under books/ exists only when its status is labs-active or published (no empty folders).
+# lab_layout: series (default, chapter-NN/lab-NN-slug with starter/solution/lab-changes) | book-defined (paths set by the manuscript; see docs/adding-a-book.md)
 books:
   - number: 0
     title: "Implementing Agentic AI: Building Your Organizational Playbook"
@@ -25,10 +26,11 @@ books:
     submodule_path: null   # created when labs start
   - number: 4
     title: "The Claude Enterprise Playbook"
-    platform: "Claude for enterprise"
-    status: planned
+    platform: "Claude Enterprise, Claude Code and the Claude Platform (direct, Amazon Bedrock, Google Cloud, Microsoft Foundry)"
+    status: labs-active
     lab_repository: ai-adoption-claude-playbook
-    submodule_path: null   # created when labs start
+    submodule_path: books/book-04-anthropic-claude
+    lab_layout: book-defined   # folders follow the paths printed in the Book 4 manuscript (labs/NN-phase/chNN-slug)
   - number: 5
     title: "The Open-Weight and Sovereign AI Playbook"
     platform: "Open-weight and sovereign models"
