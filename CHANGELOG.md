@@ -2,7 +2,7 @@
 
 ## 0.3.0 (2026-12-09)
 - Book 3 (The OpenAI Enterprise Playbook) added as a git submodule at books/book-03-openai (lab repository ai-adoption-openai-playbook); status labs-active.
-- Book 4 (The Claude Enterprise Playbook) added as a git submodule at books/book-04-anthropic-claude (lab repository ai-adoption-claude-playbook v0.2.0); status labs-active.
+- Book 4 (The Claude Enterprise Playbook) added as a git submodule at books/book-04-anthropic-claude (lab repository ai-adoption-claude-playbook v0.2.0, commit d0fdfed); status labs-active.
 - Book 4 labs rebuilt in the series lab standard, so every active book now uses the same layout, lab.json contract, evidence pack and proof sequence. The temporary book-defined layout in check_series.py was removed.
 - Series check with lab tests: PASS for Books 1 to 4.
 
