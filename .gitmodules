@@ -7,3 +7,6 @@
 [submodule "books/book-04-anthropic-claude"]
 	path = books/book-04-anthropic-claude
 	url = ../ai-adoption-claude-playbook
+[submodule "books/book-03-openai"]
+	path = books/book-03-openai
+	url = ../ai-adoption-openai-playbook
