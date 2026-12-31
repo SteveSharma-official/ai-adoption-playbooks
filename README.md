@@ -16,7 +16,7 @@ Each book has its own hands-on lab repository. This repository links them togeth
 | 3 | The OpenAI Enterprise Playbook | ChatGPT Enterprise, OpenAI Frontier, OpenAI API | [`books/book-03-openai`](books/book-03-openai/) (submodule of `ai-adoption-openai-playbook`) | Labs active |
 | 4 | The Claude Enterprise Playbook | Claude Enterprise, Claude Code, Claude Platform (direct, Bedrock, Google Cloud, Foundry) | [`books/book-04-anthropic-claude`](books/book-04-anthropic-claude/) (submodule of `ai-adoption-claude-playbook`) | Labs active |
 | 5 | The Open-Weight and Sovereign AI Playbook | Open-weight and sovereign models | `ai-adoption-open-weight-playbook` (planned) | Planned |
-| 6 | The AWS Enterprise AI Playbook | AWS AI services | `ai-adoption-aws-playbook` (planned) | Planned |
+| 6 | The AWS Enterprise AI Playbook | AWS Quick, Amazon Bedrock, Amazon Bedrock AgentCore | [`books/book-06-aws`](books/book-06-aws/) (submodule of `ai-adoption-aws-playbook`) | Labs active |
 | 7 | The Salesforce Agentforce Enterprise Playbook | Salesforce Agentforce | `ai-adoption-agentforce-playbook` (planned) | Planned |
 
 Book 0 is the vendor-neutral methodology; it has no lab repository. Planned books have no folder here until their labs start (see `series/books.yaml`).
@@ -53,6 +53,7 @@ ai-adoption-playbooks/
   books/book-02-google-gemini/      Book 2 lab repository (git submodule)
   books/book-03-openai/             Book 3 lab repository (git submodule)
   books/book-04-anthropic-claude/   Book 4 lab repository (git submodule)
+  books/book-06-aws/                Book 6 lab repository (git submodule)
   standards/                        lab, validation, naming, writing and terminology standards
   schemas/lab.schema.json           the lab.json contract every lab folder must meet
   templates/book-lab-repo/          starting files for a new book's lab repository

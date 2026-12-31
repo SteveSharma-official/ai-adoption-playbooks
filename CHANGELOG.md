@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.0 (2026-12-31)
+- Book 6 (The AWS Enterprise AI Playbook) added as a git submodule at books/book-06-aws (lab repository ai-adoption-aws-playbook v1.0.0, commit 70d831f); status labs-active.
+- schemas/lab.schema.json: a capstone lab id may be `Capstone` or `C.1`, because Book 6 prints Lab C.1.
+- standards/terminology-series.md: Book 6 fictional organisations added.
+- Series check with lab tests: PASS for Books 1, 2, 3, 4 and 6.
+
 ## 0.3.0 (2026-12-09)
 - Book 3 (The OpenAI Enterprise Playbook) added as a git submodule at books/book-03-openai (lab repository ai-adoption-openai-playbook); status labs-active.
 - Book 4 (The Claude Enterprise Playbook) added as a git submodule at books/book-04-anthropic-claude (lab repository ai-adoption-claude-playbook v0.2.0, commit d0fdfed); status labs-active.

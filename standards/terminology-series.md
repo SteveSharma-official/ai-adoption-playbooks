@@ -17,4 +17,5 @@ Terms used identically in every book and lab repository. Platform-specific frame
 |---|---|
 | 1 | Harbourline Group (harbourline.example) |
 | 2 | Kestrel Freight Group (kestrel.example) |
-| 3 to 7 | To be assigned when each book's labs start; always fictional, always `.example` domains |
+| 6 | Corrindale Freight. Sector chapters also use Tallowfield Bank, Eastmarsh Health Service and an unnamed state housing agency |
+| Other books | To be assigned when each book's labs start; always fictional, always `.example` domains |

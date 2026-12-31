@@ -10,3 +10,6 @@
 [submodule "books/book-03-openai"]
 	path = books/book-03-openai
 	url = ../ai-adoption-openai-playbook
+[submodule "books/book-06-aws"]
+	path = books/book-06-aws
+	url = ../ai-adoption-aws-playbook

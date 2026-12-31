@@ -4,7 +4,7 @@
   "type": "object",
   "required": ["id", "title", "starter_status", "tenant_steps", "has_solution_after_break"],
   "properties": {
-    "id": {"type": "string", "pattern": "^([0-9]{1,2}\\.[0-9]{1,2}|Capstone)$"},
+    "id": {"type": "string", "pattern": "^([0-9]{1,2}\\.[0-9]{1,2}|Capstone|C\\.[0-9]{1,2})$"},
     "title": {"type": "string", "minLength": 5},
     "starter_status": {"enum": ["PASS", "FAIL"]},
     "tenant_steps": {"type": "boolean"},

@@ -37,10 +37,10 @@ books:
     submodule_path: null   # created when labs start
   - number: 6
     title: "The AWS Enterprise AI Playbook"
-    platform: "AWS AI services"
-    status: planned
+    platform: "AWS Quick, Amazon Bedrock and Amazon Bedrock AgentCore"
+    status: labs-active
     lab_repository: ai-adoption-aws-playbook
-    submodule_path: null   # created when labs start
+    submodule_path: books/book-06-aws
   - number: 7
     title: "The Salesforce Agentforce Enterprise Playbook"
     platform: "Salesforce Agentforce"
