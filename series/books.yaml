@@ -33,7 +33,7 @@ books:
     title: "The Open-Weight and Sovereign AI Playbook"
     platform: "Open-weight and sovereign models"
     status: planned
-    lab_repository: ai-adoption-open-weight-playbook
+    lab_repository: ai-adoption-sovereign-ai-playbook
     submodule_path: null   # created when labs start
   - number: 6
     title: "The AWS Enterprise AI Playbook"

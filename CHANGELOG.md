@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.4.1 (2026-12-31)
+- Book 5: planned lab repository renamed to ai-adoption-sovereign-ai-playbook, the name printed in the book.
+
 ## 0.4.0 (2026-12-31)
 - Book 6 (The AWS Enterprise AI Playbook) added as a git submodule at books/book-06-aws (lab repository ai-adoption-aws-playbook v1.0.0, commit 70d831f); status labs-active.
 - schemas/lab.schema.json: a capstone lab id may be `Capstone` or `C.1`, because Book 6 prints Lab C.1.

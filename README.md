@@ -15,7 +15,7 @@ Each book has its own hands-on lab repository. This repository links them togeth
 | 2 | The Google Gemini Enterprise Playbook | Gemini in Workspace, Gemini Enterprise, Gemini Enterprise Agent Platform | [`books/book-02-google-gemini`](books/book-02-google-gemini/) (submodule of `ai-adoption-gemini-playbook`) | Labs active |
 | 3 | The OpenAI Enterprise Playbook | ChatGPT Enterprise, OpenAI Frontier, OpenAI API | [`books/book-03-openai`](books/book-03-openai/) (submodule of `ai-adoption-openai-playbook`) | Labs active |
 | 4 | The Claude Enterprise Playbook | Claude Enterprise, Claude Code, Claude Platform (direct, Bedrock, Google Cloud, Foundry) | [`books/book-04-anthropic-claude`](books/book-04-anthropic-claude/) (submodule of `ai-adoption-claude-playbook`) | Labs active |
-| 5 | The Open-Weight and Sovereign AI Playbook | Open-weight and sovereign models | `ai-adoption-open-weight-playbook` (planned) | Planned |
+| 5 | The Open-Weight and Sovereign AI Playbook | Open-weight and sovereign models | `ai-adoption-sovereign-ai-playbook` (planned) | Planned |
 | 6 | The AWS Enterprise AI Playbook | AWS Quick, Amazon Bedrock, Amazon Bedrock AgentCore | [`books/book-06-aws`](books/book-06-aws/) (submodule of `ai-adoption-aws-playbook`) | Labs active |
 | 7 | The Salesforce Agentforce Enterprise Playbook | Salesforce Agentforce | `ai-adoption-agentforce-playbook` (planned) | Planned |
 
