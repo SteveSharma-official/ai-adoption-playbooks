@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.0 (2026-12-31)
+- Book 5 (The Open-Weight and Sovereign AI Playbook) added as a git submodule at books/book-05-sovereign-ai (lab repository ai-adoption-sovereign-ai-playbook v1.0.0, commit 4ef50a3); status labs-active.
+- standards/terminology-series.md: Book 5 fictional organisations added.
+- Series check with lab tests: PASS for Books 1 to 6.
+
 ## 0.4.1 (2026-12-31)
 - Book 5: planned lab repository renamed to ai-adoption-sovereign-ai-playbook, the name printed in the book.
 - README: Book 5 status and the note above the book table brought up to date.

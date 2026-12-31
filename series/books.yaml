@@ -32,9 +32,9 @@ books:
   - number: 5
     title: "The Open-Weight and Sovereign AI Playbook"
     platform: "Open-weight and sovereign models"
-    status: planned
+    status: labs-active
     lab_repository: ai-adoption-sovereign-ai-playbook
-    submodule_path: null   # created when labs start
+    submodule_path: books/book-05-sovereign-ai
   - number: 6
     title: "The AWS Enterprise AI Playbook"
     platform: "AWS Quick, Amazon Bedrock and Amazon Bedrock AgentCore"
