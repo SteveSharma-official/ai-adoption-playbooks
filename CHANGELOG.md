@@ -2,6 +2,7 @@
 
 ## 0.4.1 (2026-12-31)
 - Book 5: planned lab repository renamed to ai-adoption-sovereign-ai-playbook, the name printed in the book.
+- README: Book 5 status and the note above the book table brought up to date.
 
 ## 0.4.0 (2026-12-31)
 - Book 6 (The AWS Enterprise AI Playbook) added as a git submodule at books/book-06-aws (lab repository ai-adoption-aws-playbook v1.0.0, commit 70d831f); status labs-active.
