@@ -4,7 +4,7 @@ The master repository for the **AI Adoption Playbooks** series by Steve Sharma: 
 
 Each book has its own hands-on lab repository. This repository links them together as git submodules and holds what every book shares: the lab standard, the validation vocabulary, the writing standard, series terminology, schemas, templates and a series-wide check.
 
-> Status: updated December 2026. The lab repositories for Books 1 to 6 are public and linked below.
+> Status: updated January 2027. The lab repositories for Books 1 to 7 are public and linked below.
 
 ## Books
 
@@ -17,7 +17,7 @@ Each book has its own hands-on lab repository. This repository links them togeth
 | 4 | The Claude Enterprise Playbook | Claude Enterprise, Claude Code, Claude Platform (direct, Bedrock, Google Cloud, Foundry) | [`books/book-04-anthropic-claude`](books/book-04-anthropic-claude/) (submodule of `ai-adoption-claude-playbook`) | Labs active |
 | 5 | The Open-Weight and Sovereign AI Playbook | Open-weight and sovereign models | [`books/book-05-sovereign-ai`](books/book-05-sovereign-ai/) (submodule of `ai-adoption-sovereign-ai-playbook`) | Labs active |
 | 6 | The AWS Enterprise AI Playbook | AWS Quick, Amazon Bedrock, Amazon Bedrock AgentCore | [`books/book-06-aws`](books/book-06-aws/) (submodule of `ai-adoption-aws-playbook`) | Labs active |
-| 7 | The Salesforce Agentforce Enterprise Playbook | Salesforce Agentforce | `ai-adoption-agentforce-playbook` (planned) | Planned |
+| 7 | The Salesforce Agentforce Enterprise Playbook | Salesforce Agentforce, Data 360, Slack | [`books/book-07-salesforce-agentforce`](books/book-07-salesforce-agentforce/) (submodule of `ai-adoption-agentforce-playbook`) | Labs active |
 
 Book 0 is the vendor-neutral methodology; it has no lab repository. Planned books have no folder here until their labs start (see `series/books.yaml`).
 
@@ -55,6 +55,7 @@ ai-adoption-playbooks/
   books/book-04-anthropic-claude/   Book 4 lab repository (git submodule)
   books/book-05-sovereign-ai/       Book 5 lab repository (git submodule)
   books/book-06-aws/                Book 6 lab repository (git submodule)
+  books/book-07-salesforce-agentforce/  Book 7 lab repository (git submodule)
   standards/                        lab, validation, naming, writing and terminology standards
   schemas/lab.schema.json           the lab.json contract every lab folder must meet
   templates/book-lab-repo/          starting files for a new book's lab repository

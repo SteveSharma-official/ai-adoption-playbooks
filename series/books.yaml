@@ -43,7 +43,7 @@ books:
     submodule_path: books/book-06-aws
   - number: 7
     title: "The Salesforce Agentforce Enterprise Playbook"
-    platform: "Salesforce Agentforce"
-    status: planned
+    platform: "Salesforce Agentforce, Data 360 and Slack"
+    status: labs-active
     lab_repository: ai-adoption-agentforce-playbook
-    submodule_path: null   # created when labs start
+    submodule_path: books/book-07-salesforce-agentforce

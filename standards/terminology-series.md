@@ -19,4 +19,5 @@ Terms used identically in every book and lab repository. Platform-specific frame
 | 2 | Kestrel Freight Group (kestrel.example) |
 | 5 | Meridian Health Cooperative. Sector chapters also use Corella Point Credit Union and an unnamed housing authority |
 | 6 | Corrindale Freight. Sector chapters also use Tallowfield Bank, Eastmarsh Health Service and an unnamed state housing agency |
+| 7 | Wattlebrook Mutual. Sector chapters also use an unnamed hospital, an unnamed Commonwealth agency and an unnamed manufacturer with shops |
 | Other books | To be assigned when each book's labs start; always fictional, always `.example` domains |

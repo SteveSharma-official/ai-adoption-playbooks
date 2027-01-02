@@ -16,3 +16,6 @@
 [submodule "books/book-05-sovereign-ai"]
 	path = books/book-05-sovereign-ai
 	url = ../ai-adoption-sovereign-ai-playbook
+[submodule "books/book-07-salesforce-agentforce"]
+	path = books/book-07-salesforce-agentforce
+	url = ../ai-adoption-agentforce-playbook

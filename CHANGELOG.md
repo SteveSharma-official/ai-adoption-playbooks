@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.6.0 (2027-01-02)
+- Book 7 (The Salesforce Agentforce Enterprise Playbook) added as a git submodule at books/book-07-salesforce-agentforce (lab repository ai-adoption-agentforce-playbook v1.0.0, commit 7803416); status labs-active.
+- standards/terminology-series.md: Book 7 fictional organisations added.
+- Series check with lab tests: PASS for Books 1 to 7.
+
 ## 0.5.0 (2026-12-31)
 - Book 5 (The Open-Weight and Sovereign AI Playbook) added as a git submodule at books/book-05-sovereign-ai (lab repository ai-adoption-sovereign-ai-playbook v1.0.0, commit 4ef50a3); status labs-active.
 - standards/terminology-series.md: Book 5 fictional organisations added.
